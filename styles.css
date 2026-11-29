@@ -484,6 +484,11 @@ button[type="reset"]:hover {
 
 
 /* page 6 map */
+.map-style #map{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .map-container {
   display: flex;
   max-width: 100%;
