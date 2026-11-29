@@ -515,6 +515,7 @@ button[type="reset"]:hover {
   position: relative;
 }
 
+
 .carousel-track {
   display: flex;
   overflow-x: auto;
@@ -529,21 +530,33 @@ button[type="reset"]:hover {
   height: 300px;
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   font-size: 2rem;
 }
+  
 
 .carousel-btn {
   size: 50px;
+  display: flex;
+  justify-content: space-between;
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background: rgba(0, 0, 0, 0.5);
-  color: white;
+  background-color: transparent;
   border: none;
-  padding: 0px 0px;
   cursor: pointer;
-  z-index: 10;
+}
+
+#prevBtn img {
+  width: auto;
+  height: 50px;
+  rotate: 90deg;
+}
+
+#nextBtn img {
+  width: auto;
+  height: 50px;
+  rotate: 270deg;
 }
 
 .prev {
@@ -557,3 +570,4 @@ button[type="reset"]:hover {
   width: 50px;
   height: 50px;
 }
+

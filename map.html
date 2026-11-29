@@ -2,75 +2,84 @@
 <html lang="en">
 
 <head>
-    <title>map</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Carattere&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="styles.css">
+  <title>map</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Carattere&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
   <style class="map-style">
-    #map { height: 500px; width: 100%; background:#261b21; }
+    #map {
+      height: 500px;
+      width: 100%;
+      background: #261b21;
+    }
   </style>
 </head>
 
 <body>
-    <header class="main-header">
-        <a href="index.html" class="logo">
-            <img src="logo.png" alt="heart icon">
-        </a>
-        <h1 class="main-title">The Black Rabbit</h1>
-    </header>
-    <nav class="main-nav">
-        <a href="index.html">Home</a>
-        <a href="ilustrations.html">Illustrations</a>
-        <a href="map.html">Map</a>
-        <a href="theories.html">Theories</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+  <header class="main-header">
+    <a href="index.html" class="logo">
+      <img src="logo.png" alt="heart icon">
+    </a>
+    <h1 class="main-title">The Black Rabbit</h1>
+  </header>
+  <nav class="main-nav">
+    <a href="index.html">Home</a>
+    <a href="ilustrations.html">Illustrations</a>
+    <a href="map.html">Map</a>
+    <a href="theories.html">Theories</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
 
 
-<div id="map" class="map-container">
-  <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
-</div>
-
-<h1 class="locations">Locations</h1>
-
-<div class="carousel">
-  <button class="carousel-btn prev" aria-label="Previous slide">&#10094;</button>
-  
-  <div class="carousel-track">
-    <div class="carousel-slide">the tracks</div>
-    <div class="carousel-slide">the forest</div>
-    <div class="carousel-slide">the cave</div>
+  <div id="map" class="map-container">
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
   </div>
-  
-  <button class="carousel-btn next" aria-label="Next slide">&#10095;</button>
-</div>
-<script src="script.js"></script>
 
 
-</div>
+<hi class="locations">locations</hi>
 
-    <footer class="main-footer">
-        <nav class="social-links">
-            <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-square-instagram"></i>
-            </a>
-            <a href="https://www.twitter.com" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-twitter"></i>
-            </a>
-            <a href="https://www.tiktok.com" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-tiktok"></i>
-            </a>
-        </nav>
-        <p class="copyright">&copy; 2077 The Black Rabbit.</p>
-    </footer>
+  <div class="carousel">
+    <button id="prevBtn" class="carousel-btn prev" aria-label="Previous slide">&#10094;
+      <img src="buttons.png" alt="">
+    </button>
+
+    <div class="carousel-track">
+      <div class="carousel-slide">the forest</div>
+      <div class="carousel-slide">the cave</div>
+    </div>
+
+    <button id="nextBtn" class="carousel-btn next" aria-label="Next slide">&#10095;
+      <img src="buttons.png" alt="">
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+
+  </div>
+  <footer class="main-footer">
+    <nav class="social-links">
+      <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-square-instagram"></i>
+      </a>
+      <a href="https://www.twitter.com" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-twitter"></i>
+      </a>
+      <a href="https://www.tiktok.com" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-tiktok"></i>
+      </a>
+    </nav>
+    <p class="copyright">&copy; 2077 The Black Rabbit.</p>
+  </footer>
 </body>
 
 </html>
