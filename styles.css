@@ -513,6 +513,7 @@ button[type="reset"]:hover {
 
 .carousel {
   position: relative;
+  height: 500px;
 }
 
 
@@ -531,15 +532,34 @@ button[type="reset"]:hover {
   display: flex;
   align-items: center;
   justify-content: start;
-  gap: 400px;
+  gap: 10px;
   font-size: 2rem;
-  
+  height: 500px;
+  padding-left:0px;
 }
 
 .img1{
-  max-height: 300px;
+  max-height: 490px;
+  border: solid 5px #B49AC1;
+  border-radius: 10px;
+  
+}
+.info{
+  align-content: top;
 }
 
+
+.info h1{
+color: #B49AC1;
+font-family: 'Carattere', cursive;
+  font-size: 50px;
+}
+
+.info p{
+  color: #B49AC1;
+  font-size: 25px;
+  max-width: 1000px;
+}
 .carousel-btn {
   size: 50px;
   display: flex;
