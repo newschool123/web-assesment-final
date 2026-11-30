@@ -44,12 +44,13 @@ body {
   display: flex;
   justify-content: center;
   gap: 10px;
-  font-size: 20px;
+  font-size: 16px;
 }
 
 .main-nav :hover {
   color: #E5D4E0;
 }
+
 
 .banner {
   display: flex;
@@ -406,6 +407,7 @@ button[type="reset"]:hover {
   color: #1a1519;
 }
 
+
 /*about us page*/
 
 .container5 {
@@ -481,7 +483,12 @@ button[type="reset"]:hover {
   max-height: 50px;
 }
 
-
+@media (max-width: 400px) {
+  .layout-container {
+    position: relative;
+    flex-direction: column;
+  }
+}
 
 /* page 6 map */
 .map-style #map{
@@ -527,12 +534,12 @@ button[type="reset"]:hover {
 
 .carousel-slide {
   flex: 0 0 100%;
-  scroll-snap-align: start;
+  scroll-snap-align: ;
   height: 300px;
   display: flex;
   align-items: center;
   justify-content: start;
-  gap: 10px;
+  gap: 15px;
   font-size: 2rem;
   height: 500px;
   padding-left:0px;
@@ -558,7 +565,8 @@ font-family: 'Carattere', cursive;
 .info p{
   color: #B49AC1;
   font-size: 25px;
-  max-width: 1000px;
+  max-width: 600px;
+  max-height: 500px;
 }
 .carousel-btn {
   size: 50px;
@@ -570,6 +578,10 @@ font-family: 'Carattere', cursive;
   background-color: transparent;
   border: none;
   cursor: pointer;
+}
+
+.img1{
+  max-width: 300px;
 }
 
 #prevBtn img {
@@ -596,3 +608,19 @@ font-family: 'Carattere', cursive;
   height: 50px;
 }
 
+@media (max-width: 400px) {
+  .carousel-slide {
+    position: relative;
+    flex-direction: column;
+  }
+}
+@media (max-width:750px) {
+  .img1{
+    max-width: 350px;
+    }
+}
+@media (max-width:800px){
+  .info p {max-width: 340px;
+    max-height: fit-content;
+  }
+}
