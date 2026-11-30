@@ -4,7 +4,7 @@ const map = L.map('map', {
   minZoom: -1
 });
 const bounds = [[0, 0], [1000, 1000]];
-L.imageOverlay('daddy.png', bounds).addTo(map);
+L.imageOverlay('map.png', bounds).addTo(map);
 map.fitBounds(bounds);
 
 

@@ -534,7 +534,6 @@ button[type="reset"]:hover {
 
 .carousel-slide {
   flex: 0 0 100%;
-  scroll-snap-align: ;
   height: 300px;
   display: flex;
   align-items: center;
