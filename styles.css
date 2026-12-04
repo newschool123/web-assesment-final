@@ -550,9 +550,7 @@ button[type="reset"]:hover {
   border-radius: 10px;
   
 }
-.info{
-  align-content: top;
-}
+
 
 
 .info h1{
@@ -568,7 +566,7 @@ font-family: 'Carattere', cursive;
   max-height: 500px;
 }
 .carousel-btn {
-  size: 50px;
+  
   display: flex;
   justify-content: center;
   position: absolute;
